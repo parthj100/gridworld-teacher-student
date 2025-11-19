@@ -113,16 +113,6 @@ gridworld_simple_experiment/
 
 ---
 
-## 🔄 Next Steps
-
-After validating this baseline, see the **vision_ar_experiment** project for a more realistic AR scenario with:
-- Visual observations (32×32 RGB images)
-- CNN architectures (teacher: 420K params, student: 26K params)
-- Realistic bandwidth costs (3KB per frame)
-- 16x model compression
-
----
-
 ## 📝 Technical Details
 
 ### Environment
@@ -144,30 +134,9 @@ After validating this baseline, see the **vision_ar_experiment** project for a m
 
 ---
 
-## 🐛 Troubleshooting
-
-**Teacher not reaching 100% success?**
-- Increase `total_timesteps` in `train_teacher.py`
-
-**Student worse than teacher?**
-- Collect more demonstrations (increase episodes)
-- Train longer (more epochs)
-
-**Visualization not showing?**
-- Make sure matplotlib backend is configured
-- Try `export MPLBACKEND=TkAgg` before running
-
----
-
 ## 📚 References
 
 - Stable-Baselines3: https://stable-baselines3.readthedocs.io/
 - Knowledge Distillation: Hinton et al. 2015
 - PPO: Schulman et al. 2017
-
----
-
-## ✨ This is a Minimal Baseline
-
-For realistic AR experiments with vision models, see: **../vision_ar_experiment/**
 
