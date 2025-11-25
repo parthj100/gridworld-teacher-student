@@ -5,7 +5,7 @@ A simple proof-of-concept demonstrating teacher-student knowledge distillation f
 
 ---
 
-## 📋 Overview
+## Overview
 
 **Task:** Navigate a 2D gridworld from random start to goal position
 
@@ -13,7 +13,7 @@ A simple proof-of-concept demonstrating teacher-student knowledge distillation f
 
 ---
 
-## 🎯 Approach
+## Approach
 
 ### Teacher (Cloud/Off-Device)
 - **Model:** PPO-trained MLP (~1K parameters)
@@ -31,7 +31,7 @@ A simple proof-of-concept demonstrating teacher-student knowledge distillation f
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Setup Environment
 
@@ -95,7 +95,7 @@ gridworld_simple_experiment/
 
 ---
 
-## 🎓 What This Demonstrates
+## What This Demonstrates
 
 1. **Knowledge distillation works** - Student learns from teacher
 2. **Latency matters** - Network delays dominate inference time
@@ -134,7 +134,7 @@ gridworld_simple_experiment/
 
 ---
 
-## 📚 References
+## References
 
 - Stable-Baselines3: https://stable-baselines3.readthedocs.io/
 - Knowledge Distillation: Hinton et al. 2015
