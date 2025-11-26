@@ -60,7 +60,7 @@ python scripts/visualize_agent.py
 
 ---
 
-## 📊 Expected Results
+## Expected Results
 
 | Mode | Success Rate | Latency (ms) | Bandwidth (bytes) |
 |------|--------------|--------------|-------------------|
@@ -113,7 +113,7 @@ gridworld_simple_experiment/
 
 ---
 
-## 📝 Technical Details
+## Technical Details
 
 ### Environment
 - **State:** 4 floats (agent_x, agent_y, goal_x, goal_y)
