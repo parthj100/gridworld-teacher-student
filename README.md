@@ -104,12 +104,12 @@ gridworld_simple_experiment/
 
 ---
 
-## ⚡ Key Takeaways
+## Key Takeaways
 
-- ✅ Simple baseline validates the approach
-- ✅ Fast to run (~1 minute total)
-- ✅ Easy to understand and debug
-- ✅ Foundation for more complex experiments
+- Simple baseline validates the approach
+- Fast to run (~1 minute total)
+- Easy to understand and debug
+- Foundation for more complex experiments
 
 ---
 
